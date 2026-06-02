@@ -1,0 +1,31 @@
+POST http://localhost:3333/videos
+Content-Type: application/json
+
+{
+  "title": "Video node",
+  "description": "Esse é o primeiro video",
+  "duration": 180
+}
+
+###
+
+GET http://localhost:3333/videos
+
+###
+
+GET http://localhost:3333/videos?search=node
+
+###
+
+PUT http://localhost:3333/videos/a24a7f4a-5918-4cf0-9d1e-e4a1d1e6b2ef
+Content-Type: application/json
+
+{
+  "title": "Video Teste",
+  "description": "Esse é o primeiro video teste",
+  "duration": 110
+}
+
+###
+
+DELETE http://localhost:3333/videos/a24a7f4a-5918-4cf0-9d1e-e4a1d1e6b2ef
