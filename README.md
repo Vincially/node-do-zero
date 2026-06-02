@@ -1,7 +1,7 @@
-Api de Exemplo para guardar informações de videos utilizando node js
+# Api de Exemplo para guardar informações de videos
 
-Utiliza Docker para subir localmente um banco de dados postgres
-
-Utiliza o microframework fastify para criação do server
-
-Utiliza dotenv para leitura de variaveis de ambiente
+#### Tecnologias utilizadas
+- Docker: utilização do banco de dados localmente;
+- Postgres: banco de dados;
+- Fastify: criação do server;
+- Dotenv: leitura de variaveis de ambiente;
